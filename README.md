@@ -3,7 +3,7 @@
 0.1.17: Добавлено автоматическое решение капчи + HiddenThread
 Описание функций под релизом.
 last ver.:
-https://github.com/ezzzzzzzzh/saechka/releases/tag/0.1.17
+https://github.com/ezzzzzzzzh/saechkasaya/releases/tag/0.1.17
 
 ## Происхождение
 
